@@ -45,16 +45,12 @@ header.top nav a:hover{color:var(--amber)}
 .links a{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border:1px solid var(--bone);padding:10px 14px;transition:background .3s,color .3s}
 .links a:hover{background:var(--bone);color:var(--obs)}
 .audio{margin-top:22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
-.play{width:64px;height:64px;border-radius:50%;border:2px solid var(--amber);background:transparent;color:var(--amber);font-size:1.3rem;cursor:pointer;display:grid;place-items:center;transition:transform .25s cubic-bezier(.2,.7,.2,1),background .3s,color .3s}
+.play{width:64px;height:64px;border-radius:50%;border:2px solid var(--amber);background:transparent;color:var(--amber);font-size:1.3rem;cursor:pointer;display:grid;place-items:center;flex:0 0 auto;transition:transform .25s cubic-bezier(.2,.7,.2,1),background .3s,color .3s}
 .play:hover{transform:scale(1.08);background:var(--amber);color:var(--obs)}
 .play:active{transform:scale(.94)}
+.play[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:var(--bone)}
 .play:focus-visible,.links a:focus-visible,header.top nav a:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
-.wave{display:flex;align-items:flex-end;gap:3px;height:44px}
-.wave i{display:block;width:4px;height:8px;background:var(--amber);opacity:.35;transition:height .15s}
-.wave.live i{animation:bar 0.9s ease-in-out infinite alternate;opacity:1}
-.wave.live i:nth-child(3n){animation-duration:.6s}
-.wave.live i:nth-child(4n){animation-duration:1.2s}
-@keyframes bar{from{height:6px}to{height:42px}}
+canvas.viz{flex:1 1 260px;min-width:220px;max-width:520px;height:64px;display:block;border:1px solid var(--line);background:rgba(0,0,0,.4)}
 .hint{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
 .embed{margin-top:22px;border:1px solid var(--line);width:100%;max-width:720px}
 .embed iframe{display:block;width:100%;height:166px;border:0}
@@ -98,6 +94,11 @@ footer{padding:36px 0;font-family:var(--mono);font-size:.7rem;letter-spacing:.2e
 </summary>
 <div class="body">
 <p>The friction of 22-shruti Indian classical raga modal grammar colliding with unquantized 180+ BPM nocturnal sound design. A refusal of commercial psy-slop and neon tropes: the ritual is kept, the gloss is not.</p>
+<div class="audio">
+<button class="play" aria-label="Play or pause Anything and Everything 30 second preview" data-player="ae">&#9654;</button>
+<canvas class="viz" width="1040" height="128" aria-hidden="true"></canvas>
+<span class="hint">30s generated preview, not the released recording</span>
+</div>
 <div class="links">
 <a href="https://music.apple.com/in/artist/dexterdamad/1883505353" target="_blank" rel="noopener">Apple Music</a>
 <a href="https://youtube.com/channel/UC5p9SNlFV5z9tpcFoQXPmIA?si=uTVye3fAKPE0k7wH" target="_blank" rel="noopener">YouTube Music</a>
@@ -115,9 +116,9 @@ footer{padding:36px 0;font-family:var(--mono);font-size:.7rem;letter-spacing:.2e
 <div class="body">
 <p>Born out of sheer alienation and creative rivalry. A raw 130 BPM acid workout: a Roland 303 squelch pushed through non-linear diode clipping, zero quantization, pure human pulse.</p>
 <div class="audio">
-<button class="play" aria-label="Play or pause GWAAR preview" data-player="gwaar">&#9654;</button>
-<div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-<span class="hint">Official SoundCloud player below</span>
+<button class="play" aria-label="Play or pause GWAAR 30 second preview" data-player="gwaar">&#9654;</button>
+<canvas class="viz" width="1040" height="128" aria-hidden="true"></canvas>
+<span class="hint">30s generated preview. Full track below.</span>
 </div>
 <div class="embed"><iframe scrolling="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/jashan-joher/gwaar&color=%23e9a23b&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false" title="GWAAR on SoundCloud" loading="lazy"></iframe></div>
 <div class="links"><a href="https://soundcloud.com/jashan-joher/gwaar" target="_blank" rel="noopener">Open on SoundCloud</a></div>
@@ -133,9 +134,9 @@ footer{padding:36px 0;font-family:var(--mono);font-size:.7rem;letter-spacing:.2e
 <div class="body">
 <p>CV modulation shifting between Raag Bhairavi (Komal Re, Ga, Dha, Ni) and Ahir Bhairav (Shuddha Ga, Komal Ni), driven by Sea World CV sequencers. A Mutable Instruments Rings physical-modeling sitar sits in the chain, and clock dividers calculate asymmetrical taal and laya that echo the breathing of Bayan and Dayan percussion.</p>
 <div class="audio">
-<button class="play" aria-label="Play or pause modular drone preview" data-player="drone">&#9654;</button>
-<div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-<span class="hint">Generated Web Audio demo, not the released recording</span>
+<button class="play" aria-label="Play or pause modular drone 30 second preview" data-player="drone">&#9654;</button>
+<canvas class="viz" width="1040" height="128" aria-hidden="true"></canvas>
+<span class="hint">30s generated Web Audio demo, not the released recording</span>
 </div>
 <div class="tags" style="margin-top:18px"><span class="tag">Sea World CV</span><span class="tag">Mutable Rings</span><span class="tag">VCV Rack</span><span class="tag">Bhairavi / Ahir Bhairav</span></div>
 </div>
@@ -162,9 +163,9 @@ footer{padding:36px 0;font-family:var(--mono);font-size:.7rem;letter-spacing:.2e
 <div class="body">
 <p>The sonic foundation of the obsidian noise aesthetic: hardware stress tests recorded live, direct to tape. Raw signal, no safety net.</p>
 <div class="audio">
-<button class="play" aria-label="Play or pause Transistors preview" data-player="transistors">&#9654;</button>
-<div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-<span class="hint">Preview placeholder, no confirmed release link</span>
+<button class="play" aria-label="Play or pause Transistors 30 second preview" data-player="transistors">&#9654;</button>
+<canvas class="viz" width="1040" height="128" aria-hidden="true"></canvas>
+<span class="hint">30s generated noise preview, placeholder, no confirmed release link</span>
 </div>
 </div>
 </details>
@@ -204,21 +205,133 @@ footer{padding:36px 0;font-family:var(--mono);font-size:.7rem;letter-spacing:.2e
 
 <script>
 (function(){
+  var PRESETS = {
+    ae:          { bpm:118, root:82.4, ratios:[1,1.0595,1.189,1.335,1.498,1.682,1.888,2], cut:900,  kick:true,  pad:false, noise:false },
+    gwaar:       { bpm:130, root:55,   ratios:[1,1.189,1.5,1.682,2],                     cut:1800, kick:true,  pad:false, noise:false },
+    drone:       { bpm:96,  root:73.4, ratios:[1,1.0667,1.2,1.3333,1.5,1.6,1.8,2],       cut:600,  kick:false, pad:true,  noise:false },
+    transistors: { bpm:90,  root:0,    ratios:[1],                                     cut:0,    kick:false, pad:false, noise:true  }
+  };
+  var PREVIEW_SECONDS = 30;
   var current = null;
-  function setLive(btn, on){
-    var wave = btn.parentElement.querySelector('.wave');
-    if(wave){ wave.classList.toggle('live', on); }
-    btn.innerHTML = on ? '&#10074;&#10074;' : '&#9654;';
-    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+
+  function noiseBuffer(ctx){
+    var b = ctx.createBuffer(1, ctx.sampleRate * 2, ctx.sampleRate);
+    var d = b.getChannelData(0);
+    for(var i=0;i<d.length;i++){ d[i] = Math.random()*2-1; }
+    return b;
   }
+
+  function schedule(kind, ctx, out, t0){
+    var p = PRESETS[kind];
+    var end = t0 + PREVIEW_SECONDS;
+    var beat = 60 / p.bpm;
+    if(p.noise){
+      var nb = noiseBuffer(ctx);
+      for(var t=t0; t<end; t+=0.25){
+        if(Math.random() < 0.6){
+          var src = ctx.createBufferSource(); src.buffer = nb;
+          var bp = ctx.createBiquadFilter(); bp.type='bandpass'; bp.frequency.value = 400 + Math.random()*3000; bp.Q.value = 4;
+          var g = ctx.createGain(); var dur = 0.03 + Math.random()*0.12;
+          g.gain.setValueAtTime(0.5, t); g.gain.exponentialRampToValueAtTime(0.001, t+dur);
+          src.connect(bp).connect(g).connect(out); src.start(t); src.stop(t+dur+0.02);
+        }
+      }
+      return;
+    }
+    if(p.pad){
+      [0,2,4].forEach(function(idx, k){
+        var o = ctx.createOscillator(); o.type='sine'; o.frequency.value = p.root * p.ratios[idx];
+        var lfo = ctx.createOscillator(); lfo.frequency.value = 0.2 + k*0.11; var depth = ctx.createGain(); depth.gain.value = 2.5;
+        lfo.connect(depth).connect(o.frequency);
+        var g = ctx.createGain(); g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(0.09, t0+3); g.gain.setValueAtTime(0.09, end-3); g.gain.exponentialRampToValueAtTime(0.0001, end);
+        o.connect(g).connect(out); o.start(t0); o.stop(end+0.05); lfo.start(t0); lfo.stop(end+0.05);
+      });
+      var nb2 = noiseBuffer(ctx);
+      for(var tb=t0; tb<end; tb+=beat){
+        var s = ctx.createBufferSource(); s.buffer = nb2;
+        var hp = ctx.createBiquadFilter(); hp.type='bandpass'; hp.frequency.value = 1800; hp.Q.value = 6;
+        var gg = ctx.createGain(); gg.gain.setValueAtTime(0.25, tb); gg.gain.exponentialRampToValueAtTime(0.001, tb+0.035);
+        s.connect(hp).connect(gg).connect(out); s.start(tb); s.stop(tb+0.05);
+      }
+      return;
+    }
+    var step = beat/2;
+    var n = 0;
+    for(var ts=t0; ts<end; ts+=step, n++){
+      if(p.kick && n % 2 === 0){
+        var ko = ctx.createOscillator(); var kg = ctx.createGain();
+        ko.type='sine'; ko.frequency.setValueAtTime(120, ts); ko.frequency.exponentialRampToValueAtTime(40, ts+0.15);
+        kg.gain.setValueAtTime(0.9, ts); kg.gain.exponentialRampToValueAtTime(0.001, ts+0.2);
+        ko.connect(kg).connect(out); ko.start(ts); ko.stop(ts+0.22);
+      }
+      var idx = (n*7 + Math.floor(n/8)) % p.ratios.length;
+      var f = p.root * p.ratios[idx] * (n % 8 === 6 ? 2 : 1);
+      var o2 = ctx.createOscillator(); o2.type='sawtooth'; o2.frequency.setValueAtTime(f, ts);
+      var lp = ctx.createBiquadFilter(); lp.type='lowpass'; lp.Q.value = 7;
+      lp.frequency.setValueAtTime(p.cut, ts); lp.frequency.exponentialRampToValueAtTime(p.cut*5, ts+step*0.4);
+      var g2 = ctx.createGain(); g2.gain.setValueAtTime(0.2, ts); g2.gain.exponentialRampToValueAtTime(0.001, ts+step*0.9);
+      o2.connect(lp).connect(g2).connect(out); o2.start(ts); o2.stop(ts+step);
+    }
+  }
+
   document.querySelectorAll('.play').forEach(function(btn){
+    var card = btn.closest('.audio');
+    var cv = card.querySelector('canvas.viz');
+    var g = cv.getContext('2d');
+    var kind = btn.getAttribute('data-player');
+    var ctx = null, an = null, data = null, raf = null, timer = null;
     btn.setAttribute('aria-pressed','false');
-    btn.addEventListener('click', function(){
-      if(current === btn){ setLive(btn,false); current = null; return; }
-      if(current){ setLive(current,false); }
-      setLive(btn,true); current = btn;
-      setTimeout(function(){ if(current === btn){ setLive(btn,false); current = null; } }, 30000);
-    });
+
+    function idle(){
+      g.clearRect(0,0,cv.width,cv.height);
+      g.strokeStyle='rgba(232,226,208,.25)'; g.lineWidth=2; g.beginPath();
+      for(var x=0;x<cv.width;x+=8){ var y = cv.height/2 + Math.sin(x/40)*4; x ? g.lineTo(x,y) : g.moveTo(x,y); }
+      g.stroke();
+    }
+    function draw(){
+      if(!an) return;
+      an.getByteTimeDomainData(data);
+      g.clearRect(0,0,cv.width,cv.height);
+      var bars = 64, bw = cv.width / bars, lvl = 0;
+      for(var k=0;k<data.length;k++){ lvl += Math.abs(data[k]-128); }
+      lvl = lvl / data.length / 128;
+      g.fillStyle = 'rgba(233,162,59,.28)';
+      for(var b=0;b<bars;b++){
+        var h = cv.height * (0.08 + 0.9*lvl*(0.5+0.5*Math.sin(b*1.3 + performance.now()/160)));
+        g.fillRect(b*bw+2, (cv.height-h)/2, bw-4, h);
+      }
+      g.strokeStyle = '#e9a23b'; g.lineWidth = 2; g.beginPath();
+      var step = cv.width / data.length;
+      for(var j=0;j<data.length;j++){
+        var yy = (data[j]/255) * cv.height;
+        j ? g.lineTo(j*step, yy) : g.moveTo(0, yy);
+      }
+      g.stroke();
+      raf = requestAnimationFrame(draw);
+    }
+    function stop(){
+      clearTimeout(timer); cancelAnimationFrame(raf);
+      if(ctx){ ctx.close(); ctx = null; an = null; }
+      btn.setAttribute('aria-pressed','false'); btn.innerHTML = '&#9654;';
+      idle();
+      if(current === stop) current = null;
+    }
+    function play(){
+      if(current) current();
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if(!AC){ card.querySelector('.hint').textContent = 'Audio not supported in this browser'; return; }
+      ctx = new AC();
+      an = ctx.createAnalyser(); an.fftSize = 1024; data = new Uint8Array(an.fftSize);
+      var master = ctx.createGain(); master.gain.value = 0.4;
+      master.connect(an); an.connect(ctx.destination);
+      schedule(kind, ctx, master, ctx.currentTime + 0.1);
+      btn.setAttribute('aria-pressed','true'); btn.innerHTML = '&#10074;&#10074;';
+      draw();
+      timer = setTimeout(stop, PREVIEW_SECONDS * 1000 + 300);
+      current = stop;
+    }
+    btn.addEventListener('click', function(){ if(ctx){ stop(); } else { play(); } });
+    idle();
   });
 })();
 </script>
