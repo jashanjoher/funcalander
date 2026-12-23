@@ -83,6 +83,8 @@ footer{padding:40px 0;font-family:var(--mono);font-size:.66rem;letter-spacing:.2
 .es{padding:90px 0;border-bottom:1px solid var(--line)}
 .es h2{font-size:clamp(2.2rem,6vw,4.2rem);font-weight:300;letter-spacing:-.03em;line-height:1;margin:14px 0 28px}
 .es p{font-family:var(--serif);font-size:1.08rem;line-height:1.75;color:#ddd6c3;max-width:58ch}
+.es .frame{border:1px solid var(--line);max-width:960px;margin-top:30px}
+.es iframe{width:100%;height:352px;display:block;border:0}
 
 /* 03c SINGLE: PLEASURE */
 .samb{padding:150px 0 130px;border-bottom:1px solid var(--line);background:#080a0b;text-align:center}
@@ -150,7 +152,7 @@ footer{padding:40px 0;font-family:var(--mono);font-size:.66rem;letter-spacing:.2
 <div class="tabs" role="tablist" aria-label="Releases">
 <button class="tab" role="tab" aria-selected="true" data-key="aae">Anything and Everything (LP)</button>
 <button class="tab" role="tab" aria-selected="false" data-key="gwaar">GWAAR</button>
-<button class="tab" role="tab" aria-selected="false" data-key="tabla">Generative Modular Raga &amp; Tabla Drone</button>
+<button class="tab" role="tab" aria-selected="false" data-key="es">Electronic Solitude</button>
 <button class="tab" role="tab" aria-selected="false" data-key="pleasure">PLEASURE</button>
 </div>
 <div class="now" id="now">Now showing: Anything and Everything (LP, YouTube playlist)</div>
@@ -217,7 +219,7 @@ footer{padding:40px 0;font-family:var(--mono);font-size:.66rem;letter-spacing:.2
 <li>VCV Rack<span>The patch that holds it together</span></li>
 </ol>
 </div>
-<div class="links"><a href="https://youtube.com/playlist?list=OLAK5uy_lteJNHTwrqhsjiWy_R9YCaBjr9Gf169nk&si=-XcrftqMVLfhIre7" target="_blank" rel="noopener">Open playlist on YouTube</a></div>
+<div class="links"><a href="https://soundcloud.com/jashan-joher" target="_blank" rel="noopener">Open SoundCloud profile</a></div>
 </div>
 </section>
 
@@ -225,7 +227,11 @@ footer{padding:40px 0;font-family:var(--mono);font-size:.66rem;letter-spacing:.2
 <div class="wrap">
 <div class="mono" style="color:var(--amber)">03b / Electronic Solitude</div>
 <h2>Electronic Solitude</h2>
-<p>An electronic release. Its playlist link is being confirmed and will be added here.</p>
+<p>An electronic release. Listen to the full playlist below.</p>
+<div class="frame">
+<iframe src="https://www.youtube.com/embed/videoseries?list=OLAK5uy_lteJNHTwrqhsjiWy_R9YCaBjr9Gf169nk" title="Electronic Solitude playlist" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+<div class="links"><a href="https://youtube.com/playlist?list=OLAK5uy_lteJNHTwrqhsjiWy_R9YCaBjr9Gf169nk" target="_blank" rel="noopener">Open Electronic Solitude on YouTube</a></div>
 </div>
 </section>
 
@@ -301,7 +307,7 @@ footer{padding:40px 0;font-family:var(--mono);font-size:.66rem;letter-spacing:.2
   var SRC = {
     aae: { src: 'https://www.youtube.com/embed/videoseries?list=OLAK5uy_lFvO-2eMTKfF0BtHvG6whBbTNFiIusyag', label: 'Anything and Everything (LP, YouTube playlist)', h: 352 },
     gwaar: { src: 'https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/jashan-joher/gwaar&color=%23e9a23b&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false', label: 'GWAAR (SoundCloud)', h: 166 },
-    tabla: { src: 'https://www.youtube.com/embed/videoseries?list=OLAK5uy_lteJNHTwrqhsjiWy_R9YCaBjr9Gf169nk', label: 'Generative Modular Raga & Tabla Drone (YouTube playlist)', h: 352 },
+    es: { src: 'https://www.youtube.com/embed/videoseries?list=OLAK5uy_lteJNHTwrqhsjiWy_R9YCaBjr9Gf169nk', label: 'Electronic Solitude (YouTube playlist)', h: 352 },
     pleasure: { src: 'https://www.youtube.com/embed/videoseries?list=OLAK5uy_mBnHTBlm8v9IQRVQfKFuDRARzAKGjnDWo', label: 'PLEASURE (YouTube playlist)', h: 352 }
   };
   var frame = document.getElementById('player');
