@@ -4,9 +4,9 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>DEXTERDAMAD | Press Kit</title>
-<meta name="description" content="DEXTERDAMAD press kit: ANYTHING AND EVERYTHING, GWAAR, Generative Modular Raga and Tabla Drone (Ambient EP), Single Ambient, MAYA DSP, TRANSISTORS." />
+<meta name="description" content="DEXTERDAMAD press kit: ANYTHING AND EVERYTHING, GWAAR, Electronic Solitude (Ambient EP), PLEASURE (Single Ambient), MAYA DSP, TRANSISTORS." />
 <style>
-:root{--obs:#0b0a09;--bone:#ece5d2;--mute:#9a9283;--line:rgba(232,226,208,.18);--amber:#e9a23b;--red:#ff3b1f;--pink:#ffc2dc;--pinkdeep:#e55b97;--ice:#8fa3b0;--mono:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace;--sans:'Helvetica Neue',Helvetica,Arial,sans-serif;--serif:Georgia,'Times New Roman',serif}
+:root{--obs:#0b0a09;--bone:#ece5d2;--mute:#9a9283;--line:rgba(232,226,208,.18);--amber:#e9a23b;--red:#ff3b1f;--pink:#ffc2dc;--ice:#8fa3b0;--mono:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace;--sans:'Helvetica Neue',Helvetica,Arial,sans-serif;--serif:Georgia,'Times New Roman',serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--obs);color:var(--bone);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -22,25 +22,41 @@ header.top nav a:hover{color:var(--amber)}
 footer{padding:40px 0;font-family:var(--mono);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
 .embed iframe{display:block;width:100%;border:0}
 
-/* HERO: monumental wordmark */
+/* HERO */
 .hero{padding:90px 0 70px;border-bottom:1px solid var(--line)}
 .hero h1{font-size:clamp(3.6rem,14vw,12rem);font-weight:900;line-height:.8;letter-spacing:-.06em;text-transform:uppercase}
 .hero h1 .o{color:transparent;-webkit-text-stroke:1.5px var(--bone)}
 .hero p{font-family:var(--serif);font-size:clamp(1.05rem,2vw,1.35rem);max-width:50ch;margin-top:28px;color:#e2dbc8}
 
-/* 01 ANYTHING AND EVERYTHING: full-bleed, no frame, shouting type */
+/* DECK: one player that swaps the real embeds */
+.deck{padding:70px 0;border-bottom:1px solid var(--line);background:#0f0d0b}
+.deck .tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));border:1px solid var(--line);margin-bottom:26px}
+.deck .tab{background:none;border:0;border-right:1px solid var(--line);color:var(--bone);font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;text-align:left;padding:18px 16px;cursor:pointer;position:relative;transition:background .3s,color .3s,transform .3s}
+.deck .tab:last-child{border-right:0}
+.deck .tab::after{content:'';position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--amber);transition:width .45s cubic-bezier(.2,.8,.2,1)}
+.deck .tab:hover{transform:translateY(-2px)}
+.deck .tab:hover::after{width:100%}
+.deck .tab[aria-selected="true"]{background:var(--bone);color:var(--obs)}
+.deck .tab[aria-selected="true"]::after{width:100%;background:var(--obs)}
+.deck .tab:focus-visible{outline:2px solid var(--amber);outline-offset:-4px}
+.deck .now{font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);margin-bottom:14px}
+.deck .frame{border:1px solid var(--line);max-width:960px;transition:border-color .4s,box-shadow .6s}
+.deck .frame:hover{border-color:rgba(233,162,59,.5);box-shadow:0 0 0 1px rgba(233,162,59,.15),0 40px 80px -40px rgba(233,162,59,.25)}
+.deck iframe{width:100%;height:352px;display:block;border:0}
+.deck .sc{height:166px}
+
+/* 01 ANYTHING AND EVERYTHING */
 .aae{padding:90px 0;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#0b0a09,#15110d)}
-.aae .big{font-size:clamp(4.2rem,18vw,16rem);font-weight:900;line-height:.78;letter-spacing:-.07em;text-transform:uppercase;color:var(--bone);word-break:break-word}
+.aae .big{font-size:clamp(4.2rem,18vw,16rem);font-weight:900;line-height:.78;letter-spacing:-.07em;text-transform:uppercase;word-break:break-word}
 .aae .big span{display:block}
 .aae .big .r{color:var(--red)}
-.aae .copy{margin-top:40px;max-width:44ch;font-size:1.1rem;font-weight:700;text-transform:uppercase;letter-spacing:.01em;line-height:1.35}
+.aae .copy{margin-top:40px;max-width:44ch;font-size:1.1rem;font-weight:700;text-transform:uppercase;line-height:1.35}
 .aae .copy small{display:block;font-family:var(--serif);font-weight:400;text-transform:none;font-size:1rem;margin-top:16px;color:#d6cdb8;line-height:1.6}
 .aae .stat{font-family:var(--mono);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-top:30px}
-.aae .embed{margin-top:50px;border:1px solid var(--line)}
 
-/* 02 GWAAR: asymmetric street poster, amber block, hostile */
+/* 02 GWAAR */
 .gwaar{padding:90px 0;border-bottom:1px solid var(--line)}
-.gwaar .grid{display:grid;grid-template-columns:1fr 2fr;gap:0;border:1px solid var(--line)}
+.gwaar .grid{display:grid;grid-template-columns:1fr 2fr;border:1px solid var(--line)}
 .gwaar .side{background:var(--amber);color:var(--obs);padding:28px;display:flex;flex-direction:column;justify-content:space-between;min-height:360px}
 .gwaar .side .rot{writing-mode:vertical-rl;transform:rotate(180deg);font-weight:900;font-size:clamp(2.6rem,7vw,5.6rem);text-transform:uppercase;letter-spacing:-.04em;line-height:.85;align-self:flex-start}
 .gwaar .side .mono{color:#2a1c06}
@@ -48,33 +64,29 @@ footer{padding:40px 0;font-family:var(--mono);font-size:.66rem;letter-spacing:.2
 .gwaar .main p{font-weight:500;font-size:1.05rem;line-height:1.55;max-width:58ch;color:#e6dfcc}
 .gwaar .main p+p{margin-top:14px}
 .gwaar .main .shout{font-size:clamp(1.3rem,3vw,2rem);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:1.05;margin-bottom:18px;color:var(--amber)}
-.gwaar .embed{margin-top:26px;border:1px solid var(--line)}
 @media (max-width:760px){.gwaar .grid{grid-template-columns:1fr}.gwaar .side .rot{writing-mode:horizontal-tb;transform:none;font-size:3rem}}
 
-/* 03 AMBIENT EP: the only tabla drone. signal path, measured and quiet */
+/* 03 AMBIENT EP */
 .ambep{padding:90px 0;border-bottom:1px solid var(--line)}
-.ambep .head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:40px}
-.ambep h2{font-size:clamp(2.2rem,6vw,4.2rem);font-weight:300;letter-spacing:-.03em;line-height:1;max-width:14ch}
+.ambep h2{font-size:clamp(2.2rem,6vw,4.2rem);font-weight:300;letter-spacing:-.03em;line-height:1;margin:14px 0 40px}
 .ambep .cols{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
 .ambep .chain{list-style:none;border-left:1px solid var(--line);padding-left:26px}
-.ambep .chain li{position:relative;padding:14px 0;border-bottom:1px dotted var(--line);font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--bone)}
+.ambep .chain li{position:relative;padding:14px 0;border-bottom:1px dotted var(--line);font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase}
 .ambep .chain li::before{content:'';position:absolute;left:-31px;top:20px;width:9px;height:9px;border-radius:50%;background:var(--amber)}
-.ambep .chain li span{display:block;color:var(--mute);font-size:.66rem;margin-top:4px;letter-spacing:.08em;text-transform:none;font-family:var(--serif);font-size:.95rem}
+.ambep .chain li span{display:block;color:var(--mute);margin-top:4px;letter-spacing:.04em;text-transform:none;font-family:var(--serif);font-size:.95rem}
 .ambep .prose{font-family:var(--serif);font-size:1.08rem;line-height:1.75;color:#ddd6c3}
 .ambep .prose p{margin-bottom:16px}
-.ambep .embed{margin-top:46px;border:1px solid var(--line);max-width:860px}
 @media (max-width:820px){.ambep .cols{grid-template-columns:1fr;gap:34px}}
 
-/* 03b SINGLE AMBIENT: cold, isolated, lots of air */
+/* 03b SINGLE: PLEASURE */
 .samb{padding:150px 0 130px;border-bottom:1px solid var(--line);background:#080a0b;text-align:center}
 .samb .lbl{color:var(--ice)}
 .samb h2{font-size:clamp(2.6rem,8vw,6rem);font-weight:200;letter-spacing:.2em;text-transform:uppercase;color:#d7e0e5;margin:26px 0 30px}
 .samb p{font-family:var(--serif);font-style:italic;color:#8c9aa3;max-width:36ch;margin:0 auto;font-size:1.1rem;line-height:1.8}
-.samb .embed{max-width:620px;margin:60px auto 0;border:1px solid #1d2428}
-.samb .links a{border-color:#4c5a62;color:#b7c4cb}
 .samb .links{justify-content:center}
+.samb .links a{border-color:#4c5a62;color:#b7c4cb}
 
-/* 04 MAYA: inverted pastel, rounded, the antithesis */
+/* 04 MAYA */
 .maya{padding:90px 0;border-bottom:1px solid var(--line)}
 .maya .panel{background:var(--pink);color:#3b1a2a;border-radius:36px;padding:56px 52px;position:relative;overflow:hidden}
 .maya .panel::after{content:'\2661';position:absolute;right:-10px;top:-40px;font-size:18rem;color:rgba(229,91,151,.18);line-height:1}
@@ -87,7 +99,7 @@ footer{padding:40px 0;font-family:var(--mono);font-size:.66rem;letter-spacing:.2
 .maya .links a:hover{background:#3b1a2a;color:var(--pink)}
 @media (max-width:760px){.maya .panel{padding:36px 26px;border-radius:24px}}
 
-/* 05 TRANSISTORS: bare-metal log, no ornament */
+/* 05 TRANSISTORS */
 .trans{padding:90px 0 110px;border-bottom:1px solid var(--line)}
 .trans h2{font-family:var(--mono);font-size:clamp(1.8rem,5vw,3rem);font-weight:700;letter-spacing:-.02em;text-transform:uppercase;margin:14px 0 26px}
 .trans pre{font-family:var(--mono);font-size:.82rem;line-height:1.9;color:#cfc7b3;background:#060504;border:1px solid var(--line);padding:24px 26px;overflow-x:auto;max-width:760px}
@@ -95,14 +107,13 @@ footer{padding:40px 0;font-family:var(--mono);font-size:.66rem;letter-spacing:.2
 .trans pre .d{color:var(--mute)}
 .trans .note{font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-top:18px}
 
-/* LISTEN + MANIFESTO + PRESS */
 .listen{padding:80px 0;border-bottom:1px solid var(--line)}
 .listen h2{font-size:clamp(2rem,5vw,3.2rem);font-weight:900;text-transform:uppercase;letter-spacing:-.03em;margin:12px 0 26px}
 .dock{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border:1px solid var(--line)}
 .dock a{display:flex;justify-content:space-between;align-items:center;padding:24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;font-family:var(--mono);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;transition:background .35s,color .35s}
 .dock a:hover{background:var(--amber);color:var(--obs)}
 .manifesto{padding:90px 0;border-bottom:1px solid var(--line)}
-.manifesto blockquote{font-family:var(--serif);font-size:clamp(1.5rem,3.6vw,2.6rem);line-height:1.3;max-width:28ch;color:var(--bone)}
+.manifesto blockquote{font-family:var(--serif);font-size:clamp(1.5rem,3.6vw,2.6rem);line-height:1.3;max-width:28ch}
 .manifesto blockquote em{color:var(--amber);font-style:normal}
 .manifesto .mono{margin-bottom:24px}
 .press{padding:80px 0}
@@ -117,25 +128,40 @@ footer{padding:40px 0;font-family:var(--mono);font-size:.66rem;letter-spacing:.2
 <div class="wrap">
 <header class="top">
 <div class="mono">DEXTERDAMAD // Press Kit</div>
-<nav><a href="#releases">Releases</a><a href="#listen">Listen</a><a href="#manifesto">Manifesto</a><a href="#press">Press</a></nav>
+<nav><a href="#deck">Player</a><a href="#releases">Releases</a><a href="#listen">Listen</a><a href="#press">Press</a></nav>
 </header>
 
 <section class="hero">
 <div class="mono" style="color:var(--amber)">Ritual Realism // Master Portfolio // 2026</div>
 <h1 style="margin-top:18px"><span style="display:block">DEXTER</span><span class="o" style="display:block">DAMAD</span></h1>
-<p>Five pillars, five different temperatures. One practice that moves from 180 BPM ritual fury to a drone that barely moves, with hardware and analog noise running underneath all of it.</p>
+<p>Five pillars, five different temperatures. Pick a release below and it plays here, on the page.</p>
 </section>
 </div>
+
+<section class="deck" id="deck">
+<div class="wrap">
+<div class="mono" style="color:var(--amber);margin-bottom:18px">Player / choose a release</div>
+<div class="tabs" role="tablist" aria-label="Releases">
+<button class="tab" role="tab" aria-selected="true" data-key="aae">Anything and Everything</button>
+<button class="tab" role="tab" aria-selected="false" data-key="gwaar">GWAAR</button>
+<button class="tab" role="tab" aria-selected="false" data-key="ambep">Electronic Solitude</button>
+<button class="tab" role="tab" aria-selected="false" data-key="pleasure">PLEASURE</button>
+</div>
+<div class="now" id="now">Now showing: Anything and Everything (YouTube playlist)</div>
+<div class="frame">
+<iframe id="player" src="https://www.youtube.com/embed/videoseries?list=OLAK5uy_lFvO-2eMTKfF0BtHvG6whBbTNFiIusyag" title="Selected release player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+</div>
+</section>
 
 <section class="aae" id="releases">
 <div class="wrap">
 <div class="mono" style="color:var(--red)">01 / LP / Anything and Everything</div>
 <div class="big" style="margin-top:26px"><span>ANYTHING</span><span>AND</span><span class="r">EVERYTHING</span></div>
 <div class="copy">180-plus BPM. No rest, no warm-up, no apology.
-<small>This is psycore built to be heard as a ritual and felt as an attack. The tempo never gives the listener a place to stand, and the record is not trying to be pleasant about it. It is metaphysical noise pushed hard enough to test what is left of the self once the pulse stops being a beat and becomes a condition. Advaita Vedanta sits underneath it as the question, and Mahakali is the answer that arrives without negotiating.</small></div>
+<small>Psycore built to be heard as ritual and felt as an attack. The tempo never gives the listener a place to stand. Advaita Vedanta sits underneath as the question, and Mahakali is the answer that arrives without negotiating.</small></div>
 <div class="stat">180+ BPM &middot; LP &middot; Ritual Realism</div>
-<div class="embed"><iframe width="100%" height="352" src="https://www.youtube.com/embed/videoseries?list=OLAK5uy_lFvO-2eMTKfF0BtHvG6whBbTNFiIusyag" title="ANYTHING AND EVERYTHING on YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-<div class="links" style="color:var(--bone)">
+<div class="links">
 <a href="https://youtube.com/playlist?list=OLAK5uy_lFvO-2eMTKfF0BtHvG6whBbTNFiIusyag&si=CcSbV6mEoNa4VJeS" target="_blank" rel="noopener">Open playlist on YouTube</a>
 <a href="https://music.apple.com/in/artist/dexterdamad/1883505353" target="_blank" rel="noopener">Apple Music</a>
 <a href="https://dexterdamad.bandcamp.com" target="_blank" rel="noopener">Bandcamp</a>
@@ -153,9 +179,8 @@ footer{padding:40px 0;font-family:var(--mono);font-size:.66rem;letter-spacing:.2
 </div>
 <div class="main">
 <div class="shout">Screaming diodes. Hostile floor. No quantization.</div>
-<p>GWAAR came out of alienation and a rivalry that never fully cooled. A 303 line is pulled out of shape and forced through non-linear diode clipping until it stops sounding like a synth and starts sounding like something being overdriven on purpose.</p>
-<p>It runs at 130 and it is not polite. The timing drifts the way a body does when it has been on the floor too long. This is street-level, industrial, hypnotic techno for a room with bad lighting and no exit sign.</p>
-<div class="embed"><iframe width="100%" height="166" scrolling="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/jashan-joher/gwaar&color=%23e9a23b&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false" title="GWAAR on SoundCloud" loading="lazy"></iframe></div>
+<p>GWAAR came out of alienation and a rivalry that never fully cooled. A 303 line is pulled out of shape and forced through non-linear diode clipping until it sounds like something being overdriven on purpose.</p>
+<p>It runs at 130 and it is not polite. This is street-level, industrial, hypnotic techno for a room with bad lighting and no exit sign.</p>
 <div class="links" style="color:var(--amber)"><a href="https://soundcloud.com/jashan-joher/gwaar" target="_blank" rel="noopener">Open on SoundCloud</a></div>
 </div>
 </div>
@@ -164,38 +189,32 @@ footer{padding:40px 0;font-family:var(--mono);font-size:.66rem;letter-spacing:.2
 
 <section class="ambep">
 <div class="wrap">
-<div class="head">
-<div>
 <div class="mono" style="color:var(--amber)">03 / EP / Generative Modular Raga and Tabla Drone</div>
-<h2 style="margin-top:14px">Ambient EP</h2>
-</div>
-</div>
+<h2>Electronic Solitude</h2>
 <div class="cols">
 <div class="prose">
-<p>This is the only release in the catalogue built from tabla drone. It is architecture rather than song: a generative raga patch in which Sea World CV sequencers step through the modal material and Mutable Instruments Rings supplies the physical-modelled sitar body.</p>
-<p>Modulation moves between Raag Bhairavi, with komal re, ga, dha and ni, and Ahir Bhairav, with shuddha ga and komal ni. Clock dividers set asymmetric taal and laya that breathe the way bayan and dayan percussion do when nobody is performing for the room.</p>
-<p>The drone never fully resolves. Nothing guides you through it. You are placed inside and left to notice what has changed.</p>
+<p>The Ambient EP, published as the playlist Electronic Solitude. This is the only release in the catalogue built on tabla drone and modular raga generation.</p>
+<p>Sea World CV sequencers step through modal material while Mutable Instruments Rings supplies a physical-modelled sitar body. Modulation moves between Raag Bhairavi and Ahir Bhairav, and clock dividers set asymmetric taal and laya.</p>
+<p>The drone is meant to stay unresolved. Nothing guides you through it.</p>
 </div>
 <ol class="chain" style="list-style:none">
 <li>Sea World CV sequencers<span>Step the modal patterns</span></li>
 <li>Mutable Instruments Rings<span>Physical-modelled sitar body</span></li>
 <li>Clock dividers<span>Asymmetric taal and laya</span></li>
-<li>Tabla drone bed<span>Microtonal stillness, never resolved</span></li>
+<li>Tabla drone bed<span>Microtonal stillness</span></li>
 <li>VCV Rack<span>The patch that holds it together</span></li>
 </ol>
 </div>
-<div class="embed"><iframe width="100%" height="352" src="https://www.youtube.com/embed/videoseries?list=OLAK5uy_lteJNHTwrqhsjiWy_R9YCaBjr9Gf169nk" title="Ambient EP on YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-<div class="links" style="color:var(--bone)"><a href="https://youtube.com/playlist?list=OLAK5uy_lteJNHTwrqhsjiWy_R9YCaBjr9Gf169nk&si=-XcrftqMVLfhIre7" target="_blank" rel="noopener">Open Ambient EP on YouTube</a></div>
+<div class="links"><a href="https://youtube.com/playlist?list=OLAK5uy_lteJNHTwrqhsjiWy_R9YCaBjr9Gf169nk&si=-XcrftqMVLfhIre7" target="_blank" rel="noopener">Open Electronic Solitude on YouTube</a></div>
 </div>
 </section>
 
 <section class="samb">
 <div class="wrap">
-<div class="mono lbl">03b / Single</div>
-<h2>Single Ambient</h2>
-<p>Cold air, a single sustained fact, and no one else in the room. A texture study in isolation: sub-bass held long enough to stop feeling like sound and start feeling like weather.</p>
-<div class="embed"><iframe width="100%" height="352" src="https://www.youtube.com/embed/videoseries?list=OLAK5uy_mBnHTBlm8v9IQRVQfKFuDRARzAKGjnDWo" title="Single Ambient on YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-<div class="links"><a href="https://youtube.com/playlist?list=OLAK5uy_mBnHTBlm8v9IQRVQfKFuDRARzAKGjnDWo&si=iYCmumtI8Do7Vc0t" target="_blank" rel="noopener">Open Single Ambient on YouTube</a></div>
+<div class="mono lbl">03b / Single Ambient</div>
+<h2>PLEASURE</h2>
+<p>Published as the playlist PLEASURE. A cold, isolated listen, with no raga or tabla material attached.</p>
+<div class="links"><a href="https://youtube.com/playlist?list=OLAK5uy_mBnHTBlm8v9IQRVQfKFuDRARzAKGjnDWo&si=iYCmumtI8Do7Vc0t" target="_blank" rel="noopener">Open PLEASURE on YouTube</a></div>
 </div>
 </section>
 
@@ -204,7 +223,7 @@ footer{padding:40px 0;font-family:var(--mono);font-size:.66rem;letter-spacing:.2
 <div class="panel">
 <div class="mono lbl">04 / Alter-ego / Software and Hardware</div>
 <h2>maya dsp</h2>
-<p>The pink one. The soft-touch, bubblegum counterpart to an obsidian practice, and deliberately the opposite temperature. Same engineering, sweeter packaging, and no apology for the sweetness.</p>
+<p>The pink one. The soft-touch, bubblegum counterpart to an obsidian practice, and deliberately the opposite temperature.</p>
 <p>Under the cute surface is a C++ DSP suite built on JUCE 8.0.4, with ESP32-S3 embedded hardware and custom Eurorack modules driving it.</p>
 <div class="chips"><span>C++</span><span>JUCE 8.0.4</span><span>ESP32-S3</span><span>Eurorack</span></div>
 <div class="links"><a href="https://github.com/jashanjoher/maya-dsp" target="_blank" rel="noopener">View on GitHub</a></div>
@@ -216,20 +235,20 @@ footer{padding:40px 0;font-family:var(--mono);font-size:.66rem;letter-spacing:.2
 <div class="wrap">
 <div class="mono" style="color:var(--amber)">05 / Analog hardware</div>
 <h2>Transistors</h2>
-<pre><span class="d">// bench log, unedited</span>
+<pre><span class="d">// bench log, illustrative</span>
 <span class="k">[STRESS]</span> push rail past rated headroom
 <span class="k">[STRESS]</span> drive base hard into saturation
 <span class="k">[FAULT]</span>  thermal runaway on output stage
 <span class="d">// no heatsink. no safety net.</span>
 <span class="k">[HOLD]</span>   record what survives</pre>
-<p class="note">Circuit stress tests. The signal is kept raw because the breakdown is the subject. No listening link yet.</p>
+<p class="note">Circuit stress tests. No listening link yet.</p>
 </div>
 </section>
 
 <section class="listen" id="listen">
 <div class="wrap">
-<div class="mono" style="color:var(--amber)">02 / Listen</div>
-<h2>Where to hear it</h2>
+<div class="mono" style="color:var(--amber)">Where to hear it</div>
+<h2>Listen</h2>
 <div class="dock">
 <a href="https://music.apple.com/in/artist/dexterdamad/1883505353" target="_blank" rel="noopener"><span>Apple Music</span><span>&#8599;</span></a>
 <a href="https://youtube.com/channel/UC5p9SNlFV5z9tpcFoQXPmIA?si=uTVye3fAKPE0k7wH" target="_blank" rel="noopener"><span>YouTube Music</span><span>&#8599;</span></a>
@@ -242,14 +261,14 @@ footer{padding:40px 0;font-family:var(--mono);font-size:.66rem;letter-spacing:.2
 
 <section class="manifesto" id="manifesto">
 <div class="wrap">
-<div class="mono" style="color:var(--amber)">03 / Manifesto</div>
+<div class="mono" style="color:var(--amber)">Manifesto</div>
 <blockquote>Music is not a feed. It is a room you enter and <em>cannot leave on your own terms.</em></blockquote>
 </div>
 </section>
 
 <section class="press" id="press">
 <div class="wrap">
-<div class="mono" style="color:var(--amber)">04 / Press</div>
+<div class="mono" style="color:var(--amber)">Press</div>
 <h2>Press and booking</h2>
 <p>Press quotes will be added once they are confirmed with their sources. Booking and press contact: to be added.</p>
 </div>
@@ -257,5 +276,25 @@ footer{padding:40px 0;font-family:var(--mono);font-size:.66rem;letter-spacing:.2
 
 <div class="wrap"><footer>DEXTERDAMAD // Anything and Everything // Ritual Realism // 2026</footer></div>
 
+<script>
+(function(){
+  var SRC = {
+    aae: { src: 'https://www.youtube.com/embed/videoseries?list=OLAK5uy_lFvO-2eMTKfF0BtHvG6whBbTNFiIusyag', label: 'Anything and Everything (YouTube playlist)', h: 352 },
+    gwaar: { src: 'https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/jashan-joher/gwaar&color=%23e9a23b&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false', label: 'GWAAR (SoundCloud)', h: 166 },
+    ambep: { src: 'https://www.youtube.com/embed/videoseries?list=OLAK5uy_lteJNHTwrqhsjiWy_R9YCaBjr9Gf169nk', label: 'Electronic Solitude (YouTube playlist)', h: 352 },
+    pleasure: { src: 'https://www.youtube.com/embed/videoseries?list=OLAK5uy_mBnHTBlm8v9IQRVQfKFuDRARzAKGjnDWo', label: 'PLEASURE (YouTube playlist)', h: 352 }
+  };
+  var frame = document.getElementById('player');
+  var now = document.getElementById('now');
+  var tabs = document.querySelectorAll('.deck .tab');
+  function select(key){
+    var s = SRC[key]; if(!s) return;
+    frame.src = s.src; frame.style.height = s.h + 'px';
+    now.textContent = 'Now showing: ' + s.label;
+    tabs.forEach(function(t){ t.setAttribute('aria-selected', t.getAttribute('data-key') === key ? 'true' : 'false'); });
+  }
+  tabs.forEach(function(t){ t.addEventListener('click', function(){ select(t.getAttribute('data-key')); }); });
+})();
+</script>
 </body>
 </html>
