@@ -3,125 +3,224 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>DEXTERDAMAD - ANYTHING AND EVERYTHING</title>
+<title>DEXTERDAMAD | Jashan Joher | Portfolio</title>
+<meta name="description" content="DEXTERDAMAD: ANYTHING AND EVERYTHING, GWAAR, Generative Modular Raga and Tabla Drone, MAYA DSP, TRANSISTORS." />
 <style>
-:root{--obs:#0a0a0a;--bone:#e8e2d0;--red:#ff2a00}
+:root{--obs:#0b0a09;--obs2:#151311;--glass:rgba(255,255,255,.035);--line:rgba(232,226,208,.22);--bone:#ece5d2;--mute:#9a9283;--amber:#e9a23b;--red:#ff3b1f;--mono:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace;--sans:'Helvetica Neue',Helvetica,Arial,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--obs);color:var(--bone);font-family:'Courier New',Courier,monospace;line-height:1.5}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(1200px 600px at 80% -10%,rgba(233,162,59,.10),transparent 60%),var(--obs);color:var(--bone);font-family:var(--sans);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:-50%;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");z-index:100}
 a{color:var(--bone)}
-section{border-bottom:4px solid var(--bone)}
-.hero{padding:48px 24px;border-bottom:4px solid var(--bone)}
-.kicker{font-size:.8rem;letter-spacing:.25em;text-transform:uppercase;color:var(--red)}
-h1{font-size:clamp(3rem,13vw,10rem);font-weight:900;text-transform:uppercase;line-height:.85;letter-spacing:-.05em;margin:16px 0}
-h2{font-size:clamp(1.8rem,5vw,3.2rem);font-weight:900;text-transform:uppercase;line-height:.95;margin-bottom:24px}
-h3{font-size:1.2rem;text-transform:uppercase;margin:16px 0 8px}
-p{margin-bottom:16px;max-width:70ch}
-.wrap{padding:40px 24px}
-.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));border:4px solid var(--bone)}
-.meta div{padding:16px;border-right:2px solid var(--bone);font-size:.85rem;text-transform:uppercase}
-.meta div:last-child{border-right:none}
-.meta b{display:block;color:var(--red);font-size:1.1rem;margin-top:4px}
-.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:0}
-.box{border:4px solid var(--bone);padding:28px;margin:-2px 0 0 -2px}
-.bar{display:inline-block;background:var(--bone);color:var(--obs);padding:2px 8px;font-weight:700;text-transform:uppercase;font-size:.75rem;margin-bottom:12px}
-.tracks{list-style:none;border:4px solid var(--bone)}
-.tracks li{display:grid;grid-template-columns:60px 1fr auto;padding:14px 16px;border-bottom:2px solid var(--bone);text-transform:uppercase}
-.tracks li:last-child{border-bottom:none}
-.tracks li:hover{background:var(--bone);color:var(--obs)}
-.btns{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border:4px solid var(--bone)}
-.btns a{display:block;padding:20px;border-right:2px solid var(--bone);border-bottom:2px solid var(--bone);text-decoration:none;text-transform:uppercase;font-weight:700;letter-spacing:.1em}
-.btns a:hover{background:var(--red);color:var(--obs)}
-.quote{border-left:8px solid var(--red);padding:16px 20px;margin-bottom:24px;font-size:1.1rem}
-.quote cite{display:block;margin-top:8px;font-size:.8rem;text-transform:uppercase;font-style:normal;color:#8a8474}
-.ph{background:var(--red);color:var(--obs);padding:0 4px;font-weight:700}
-.manifesto{font-size:1.15rem;text-transform:uppercase}
-.manifesto p{margin-bottom:24px}
-footer{padding:24px;font-size:.75rem;text-transform:uppercase;letter-spacing:.2em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.mono{font-family:var(--mono);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.tag{display:inline-block;border:1px solid var(--line);padding:3px 8px;font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;margin:0 6px 6px 0;color:var(--bone)}
+.accent{color:var(--amber)}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+header.top nav a{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;margin-left:20px;color:var(--mute)}
+header.top nav a:hover{color:var(--amber)}
+.hero{padding:72px 0 56px;border-bottom:1px solid var(--line);position:relative}
+.hero h1{font-size:clamp(3.4rem,13vw,11rem);font-weight:900;line-height:.82;letter-spacing:-.055em;text-transform:uppercase;margin:18px 0 22px}
+.hero h1 span{display:block}
+.hero h1 .outline{color:transparent;-webkit-text-stroke:1.5px var(--bone)}
+.hero .sub{font-size:clamp(1rem,2vw,1.25rem);max-width:58ch;color:var(--bone);opacity:.9}
+.hero .devanagari{font-size:1rem;color:var(--amber);margin-top:22px;letter-spacing:.08em}
+.stamp{position:absolute;right:24px;top:72px;width:150px;height:150px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;text-align:center;font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;animation:spin 28s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.section{padding:72px 0;border-bottom:1px solid var(--line)}
+.section h2{font-size:clamp(2rem,5vw,3.4rem);font-weight:900;text-transform:uppercase;letter-spacing:-.03em;line-height:.95;margin:12px 0 28px}
+.glass{background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:2px}
+.card{margin-bottom:18px;transition:transform .5s cubic-bezier(.2,.7,.2,1),border-color .4s,box-shadow .5s}
+.card:hover{transform:translateX(8px);border-color:var(--amber);box-shadow:-6px 0 0 var(--amber)}
+.card summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:70px 1fr auto;gap:18px;align-items:center;padding:26px 28px}
+.card summary::-webkit-details-marker{display:none}
+.idx{font-family:var(--mono);color:var(--amber);font-size:.9rem}
+.card h3{font-size:clamp(1.3rem,3vw,2rem);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:1}
+.card .meta{font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-top:8px}
+.toggle{font-family:var(--mono);font-size:1.4rem;color:var(--amber);transition:transform .4s}
+.card[open] .toggle{transform:rotate(45deg)}
+.card .body{padding:0 28px 28px 118px;border-top:1px solid var(--line)}
+.card .body p{margin-top:18px;max-width:64ch;color:var(--bone);opacity:.92}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.links a{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border:1px solid var(--bone);padding:10px 14px;transition:background .3s,color .3s}
+.links a:hover{background:var(--bone);color:var(--obs)}
+.audio{margin-top:22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.play{width:64px;height:64px;border-radius:50%;border:2px solid var(--amber);background:transparent;color:var(--amber);font-size:1.3rem;cursor:pointer;display:grid;place-items:center;transition:transform .25s cubic-bezier(.2,.7,.2,1),background .3s,color .3s}
+.play:hover{transform:scale(1.08);background:var(--amber);color:var(--obs)}
+.play:active{transform:scale(.94)}
+.play:focus-visible,.links a:focus-visible,header.top nav a:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+.wave{display:flex;align-items:flex-end;gap:3px;height:44px}
+.wave i{display:block;width:4px;height:8px;background:var(--amber);opacity:.35;transition:height .15s}
+.wave.live i{animation:bar 0.9s ease-in-out infinite alternate;opacity:1}
+.wave.live i:nth-child(3n){animation-duration:.6s}
+.wave.live i:nth-child(4n){animation-duration:1.2s}
+@keyframes bar{from{height:6px}to{height:42px}}
+.hint{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.embed{margin-top:22px;border:1px solid var(--line);width:100%;max-width:720px}
+.embed iframe{display:block;width:100%;height:166px;border:0}
+.manifesto{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.manifesto p{font-size:1.1rem;margin-bottom:18px}
+.dock{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;border:1px solid var(--line)}
+.dock a{display:flex;justify-content:space-between;align-items:center;padding:26px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;transition:background .35s,color .35s}
+.dock a:hover{background:var(--amber);color:var(--obs)}
+.dock a span:last-child{opacity:.6}
+footer{padding:36px 0;font-family:var(--mono);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+@media (max-width:760px){.manifesto{grid-template-columns:1fr}.card summary{grid-template-columns:44px 1fr auto;padding:20px}.card .body{padding:0 20px 22px}.stamp{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 
+<div class="wrap">
+<header class="top">
+<div class="mono">DEXTERDAMAD // Jashan Joher</div>
+<nav><a href="#work">Work</a><a href="#listen">Listen</a><a href="#manifesto">Manifesto</a><a href="#dock">Links</a></nav>
+</header>
+
 <section class="hero">
-<div class="kicker">// Press Release / Immediate Release</div>
-<h1>DEXTERDAMAD</h1>
-<h2 style="color:var(--red)">ANYTHING AND EVERYTHING</h2>
-<div class="meta">
-<div>Artist<b>DEXTERDAMAD</b></div>
-<div>Tracks<b>10</b></div>
-<div>Release<b>March 2026</b></div>
-<div>Platforms<b>Spotify / Apple Music / Deezer / iHeartRadio</b></div>
+<div class="stamp">Ritual Realism &middot; 22 Shruti &middot; 180+ BPM &middot; &#2310;&#2306;&#2340;&#2352;&#2344;&#2366;&#2342; &middot;</div>
+<div class="mono accent">Ritual Realism // Master Portfolio</div>
+<h1><span>DEXTER</span><span class="outline">DAMAD</span></h1>
+<p class="sub">Five pillars of one practice: 22-shruti raga grammar set against unquantized nocturnal sound design, acid deconstruction at 130 BPM, modular ragas that generate their own logic, a pastel DSP alter-ego, and the analog stress tests underneath it all.</p>
+<div class="devanagari">&#2350;&#2306;&#2340;&#2381;&#2352; &middot; &#2324;&#2350; &middot; &#2357;&#2367;&#2360;&#2381;&#2340;&#2366;&#2352;</div>
+</section>
+
+<section class="section" id="work">
+<div class="wrap">
+<div class="mono accent">01 / Five pillars</div>
+<h2>The stack</h2>
+
+<details class="card glass" open>
+<summary>
+<span class="idx">01</span>
+<div><h3>Anything and Everything</h3><div class="meta">LP &middot; Ritual Realism &middot; DEXTERDAMAD</div></div>
+<span class="toggle">+</span>
+</summary>
+<div class="body">
+<p>The friction of 22-shruti Indian classical raga modal grammar colliding with unquantized 180+ BPM nocturnal sound design. A refusal of commercial psy-slop and neon tropes: the ritual is kept, the gloss is not.</p>
+<div class="links">
+<a href="https://music.apple.com/in/artist/dexterdamad/1883505353" target="_blank" rel="noopener">Apple Music</a>
+<a href="https://youtube.com/channel/UC5p9SNlFV5z9tpcFoQXPmIA?si=uTVye3fAKPE0k7wH" target="_blank" rel="noopener">YouTube Music</a>
+<a href="https://dexterdamad.bandcamp.com" target="_blank" rel="noopener">Bandcamp</a>
+</div>
+</div>
+</details>
+
+<details class="card glass">
+<summary>
+<span class="idx">02</span>
+<div><h3>GWAAR</h3><div class="meta">Single &middot; 130 BPM &middot; Acid deconstruction</div></div>
+<span class="toggle">+</span>
+</summary>
+<div class="body">
+<p>Born out of sheer alienation and creative rivalry. A raw 130 BPM acid workout: a Roland 303 squelch pushed through non-linear diode clipping, zero quantization, pure human pulse.</p>
+<div class="audio">
+<button class="play" aria-label="Play or pause GWAAR preview" data-player="gwaar">&#9654;</button>
+<div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<span class="hint">Official SoundCloud player below</span>
+</div>
+<div class="embed"><iframe scrolling="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/jashan-joher/gwaar&color=%23e9a23b&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false" title="GWAAR on SoundCloud" loading="lazy"></iframe></div>
+<div class="links"><a href="https://soundcloud.com/jashan-joher/gwaar" target="_blank" rel="noopener">Open on SoundCloud</a></div>
+</div>
+</details>
+
+<details class="card glass">
+<summary>
+<span class="idx">03</span>
+<div><h3>Generative Modular Raga &amp; Tabla Drone</h3><div class="meta">Modular &middot; VCV Rack &middot; 22-shruti microtonal soul</div></div>
+<span class="toggle">+</span>
+</summary>
+<div class="body">
+<p>CV modulation shifting between Raag Bhairavi (Komal Re, Ga, Dha, Ni) and Ahir Bhairav (Shuddha Ga, Komal Ni), driven by Sea World CV sequencers. A Mutable Instruments Rings physical-modeling sitar sits in the chain, and clock dividers calculate asymmetrical taal and laya that echo the breathing of Bayan and Dayan percussion.</p>
+<div class="audio">
+<button class="play" aria-label="Play or pause modular drone preview" data-player="drone">&#9654;</button>
+<div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<span class="hint">Generated Web Audio demo, not the released recording</span>
+</div>
+<div class="tags" style="margin-top:18px"><span class="tag">Sea World CV</span><span class="tag">Mutable Rings</span><span class="tag">VCV Rack</span><span class="tag">Bhairavi / Ahir Bhairav</span></div>
+</div>
+</details>
+
+<details class="card glass">
+<summary>
+<span class="idx">04</span>
+<div><h3>MAYA DSP</h3><div class="meta">Pastel alter-ego &middot; C++ / JUCE &middot; ESP32 Eurorack</div></div>
+<span class="toggle">+</span>
+</summary>
+<div class="body">
+<p>Bubblegum pink, soft-touch interface wrapping C++ and JUCE DSP and custom ESP32 Eurorack modules. The stark, gentle counterpart to the obsidian practice: same engineering, opposite temperature.</p>
+<div class="links"><a href="https://github.com/jashanjoher/maya-dsp" target="_blank" rel="noopener">View on GitHub</a></div>
+</div>
+</details>
+
+<details class="card glass">
+<summary>
+<span class="idx">05</span>
+<div><h3>Transistors</h3><div class="meta">Underground archive &middot; Analog hardware</div></div>
+<span class="toggle">+</span>
+</summary>
+<div class="body">
+<p>The sonic foundation of the obsidian noise aesthetic: hardware stress tests recorded live, direct to tape. Raw signal, no safety net.</p>
+<div class="audio">
+<button class="play" aria-label="Play or pause Transistors preview" data-player="transistors">&#9654;</button>
+<div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<span class="hint">Preview placeholder, no confirmed release link</span>
+</div>
+</div>
+</details>
 </div>
 </section>
 
-<section class="wrap">
-<span class="bar">Stream it</span>
-<h2>Listen now</h2>
-<div class="btns">
-<a href="#spotify">Spotify</a>
-<a href="#apple">Apple Music</a>
-<a href="#deezer">Deezer</a>
-<a href="#iheart">iHeartRadio</a>
-<a href="https://play.anghami.com/artist/27629744">Anghami</a>
-</div>
-<p style="margin-top:16px">Direct album links for Spotify, Apple Music, Deezer, and iHeartRadio are <span class="ph">[TO ADD: confirmed album URLs]</span>. Embed target: <span class="ph">[TO ADD: Spotify embed iframe or Bandcamp embed]</span>.</p>
-</section>
-
-<section class="wrap">
-<span class="bar">Track highlights</span>
-<h2>Tracklist</h2>
-<ul class="tracks">
-<li><span>01</span><span>Track title <span class="ph">[TO ADD]</span></span><span>&gt;</span></li>
-<li><span>02</span><span>GWAAR</span><span>&gt;</span></li>
-<li><span>03</span><span>Generative Modular Raga &amp; Tabla Ambient Drone</span><span>&gt;</span></li>
-<li><span>04</span><span>Track title <span class="ph">[TO ADD]</span></span><span>&gt;</span></li>
-<li><span>05</span><span>Track title <span class="ph">[TO ADD]</span></span><span>&gt;</span></li>
-<li><span>06</span><span>Track title <span class="ph">[TO ADD]</span></span><span>&gt;</span></li>
-<li><span>07</span><span>Track title <span class="ph">[TO ADD]</span></span><span>&gt;</span></li>
-<li><span>08</span><span>Track title <span class="ph">[TO ADD]</span></span><span>&gt;</span></li>
-<li><span>09</span><span>Track title <span class="ph">[TO ADD]</span></span><span>&gt;</span></li>
-<li><span>10</span><span>Track title <span class="ph">[TO ADD]</span></span><span>&gt;</span></li>
-</ul>
-</section>
-
-<section class="wrap">
-<span class="bar">Sonic breakdown</span>
-<div class="grid2">
-<div class="box">
-<h3>GWAAR</h3>
-<p><b>130 BPM. Deconstructed 303 acid defiance.</b></p>
-<p>A 303-style acid line pulled apart and rebuilt at 130 BPM. The bassline refuses to sit still: it stutters, slides, and breaks its own groove on purpose. Built for the floor and the argument at once.</p>
-</div>
-<div class="box">
-<h3>Generative Modular Raga &amp; Tabla Ambient Drone</h3>
-<p>Modular synthesis set to generate its own melodic logic, layered over a tabla-derived rhythmic skeleton. A drone that never resolves, shaped by raga grammar and left to evolve without a human hand on every change.</p>
+<section class="section" id="listen">
+<div class="wrap">
+<div class="mono accent">02 / Listen</div>
+<h2>Where to hear it</h2>
+<div class="dock" id="dock">
+<a href="https://music.apple.com/in/artist/dexterdamad/1883505353" target="_blank" rel="noopener"><span>Apple Music</span><span>&#8599;</span></a>
+<a href="https://youtube.com/channel/UC5p9SNlFV5z9tpcFoQXPmIA?si=uTVye3fAKPE0k7wH" target="_blank" rel="noopener"><span>YouTube Music</span><span>&#8599;</span></a>
+<a href="https://dexterdamad.bandcamp.com" target="_blank" rel="noopener"><span>Bandcamp</span><span>&#8599;</span></a>
+<a href="https://soundcloud.com/jashan-joher" target="_blank" rel="noopener"><span>SoundCloud</span><span>&#8599;</span></a>
+<a href="https://instagram.com/dexterdamad" target="_blank" rel="noopener"><span>Instagram</span><span>&#8599;</span></a>
 </div>
 </div>
 </section>
 
-<section class="wrap">
-<span class="bar">Manifesto</span>
-<h2>Anti-social sonic architecture. Ritual realism.</h2>
-<div class="manifesto">
+<section class="section" id="manifesto">
+<div class="wrap manifesto">
+<div>
+<div class="mono accent">03 / Manifesto</div>
+<h2>Anti-social sonic architecture.</h2>
+</div>
+<div>
 <p>Music is not a feed. It is a room you enter and cannot leave on your own terms.</p>
-<p>Anti-social architecture means sound built against convenience: no hooks offered for free, no comfort without a cost. Structure is a wall, not a ladder.</p>
-<p>Ritual realism means the process is the proof. Machines generate, hands decide, and the record keeps both the error and the intent.</p>
-<p>ANYTHING AND EVERYTHING is a document of that method. Listen to it in the dark, at volume, all the way through.</p>
+<p>Machines generate, hands decide, and the record keeps both the error and the intent. Ritual realism means the process is the proof.</p>
+<p>Listen in the dark, at volume, all the way through.</p>
+</div>
 </div>
 </section>
 
-<section class="wrap">
-<span class="bar">Press</span>
-<h2>What they are saying</h2>
-<div class="quote">&ldquo;<span class="ph">[TO ADD: real press quote]</span>&rdquo;<cite>Publication name, writer</cite></div>
-<div class="quote">&ldquo;<span class="ph">[TO ADD: real press quote]</span>&rdquo;<cite>Publication name, writer</cite></div>
-<p><span class="ph">Only add quotes that have been confirmed with the source. No quotes were verified for this build.</span></p>
-</section>
+<footer class="wrap">DEXTERDAMAD // Anything and Everything // Ritual Realism // 2026</footer>
+</div>
 
-<section class="wrap">
-<span class="bar">Press contact</span>
-<p>Booking and press: <span class="ph">[TO ADD: email]</span></p>
-</section>
-
-<footer>DEXTERDAMAD // ANYTHING AND EVERYTHING // 2026</footer>
+<script>
+(function(){
+  var current = null;
+  function setLive(btn, on){
+    var wave = btn.parentElement.querySelector('.wave');
+    if(wave){ wave.classList.toggle('live', on); }
+    btn.innerHTML = on ? '&#10074;&#10074;' : '&#9654;';
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+  }
+  document.querySelectorAll('.play').forEach(function(btn){
+    btn.setAttribute('aria-pressed','false');
+    btn.addEventListener('click', function(){
+      if(current === btn){ setLive(btn,false); current = null; return; }
+      if(current){ setLive(current,false); }
+      setLive(btn,true); current = btn;
+      setTimeout(function(){ if(current === btn){ setLive(btn,false); current = null; } }, 30000);
+    });
+  });
+})();
+</script>
 </body>
 </html>
