@@ -3,47 +3,76 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>DEXTERDAMAD | Jashan Joher | Portfolio</title>
-<meta name="description" content="DEXTERDAMAD: ANYTHING AND EVERYTHING, GWAAR, Ambient EP, Single Ambient, MAYA DSP, TRANSISTORS." />
+<title>DEXTERDAMAD | Anything and Everything | Press Kit</title>
+<meta name="description" content="DEXTERDAMAD press kit: ANYTHING AND EVERYTHING (LP), GWAAR, Ambient EP, Single Ambient, MAYA DSP, TRANSISTORS." />
 <style>
-:root{--obs:#0b0a09;--glass:rgba(255,255,255,.035);--line:rgba(232,226,208,.22);--bone:#ece5d2;--mute:#9a9283;--amber:#e9a23b;--mono:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace;--sans:'Helvetica Neue',Helvetica,Arial,sans-serif}
+:root{--obs:#0b0a09;--obs2:#141210;--glass:rgba(255,255,255,.03);--line:rgba(232,226,208,.2);--bone:#ece5d2;--mute:#9a9283;--amber:#e9a23b;--mono:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace;--sans:'Helvetica Neue',Helvetica,Arial,sans-serif;--serif:Georgia,'Times New Roman',serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:radial-gradient(1200px 600px at 80% -10%,rgba(233,162,59,.10),transparent 60%),var(--obs);color:var(--bone);font-family:var(--sans);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{background:radial-gradient(1200px 600px at 85% -10%,rgba(233,162,59,.09),transparent 60%),var(--obs);color:var(--bone);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;opacity:.06;z-index:50;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
 a{color:var(--bone)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-.mono{font-family:var(--mono);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.mono{font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
 .accent{color:var(--amber)}
 header.top{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid var(--line);flex-wrap:wrap;gap:12px}
-header.top nav a{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;margin-left:20px;color:var(--mute)}
+header.top nav a{font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;margin-left:20px;color:var(--mute)}
 header.top nav a:hover{color:var(--amber)}
-.hero{padding:72px 0 56px;border-bottom:1px solid var(--line)}
-.hero h1{font-size:clamp(3.4rem,13vw,11rem);font-weight:900;line-height:.82;letter-spacing:-.055em;text-transform:uppercase;margin:18px 0 22px}
+.hero{padding:80px 0 60px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(3.4rem,13vw,11rem);font-weight:900;line-height:.82;letter-spacing:-.055em;text-transform:uppercase;margin:18px 0 26px}
 .hero h1 span{display:block}
 .hero h1 .outline{color:transparent;-webkit-text-stroke:1.5px var(--bone)}
-.hero .sub{font-size:clamp(1rem,2vw,1.25rem);max-width:58ch;opacity:.9}
-.section{padding:72px 0;border-bottom:1px solid var(--line)}
-.section h2{font-size:clamp(2rem,5vw,3.4rem);font-weight:900;text-transform:uppercase;letter-spacing:-.03em;line-height:.95;margin:12px 0 28px}
-.glass{background:var(--glass);border:1px solid var(--line);border-radius:6px;padding:24px;margin-bottom:20px;transition:transform .45s cubic-bezier(.2,.8,.2,1),border-color .3s}
-.glass:hover{transform:translateY(-3px);border-color:rgba(233,162,59,.55)}
-.glass h3{font-size:clamp(1.2rem,3vw,1.8rem);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:1.05;margin-bottom:8px}
-.glass p{margin:12px 0;max-width:68ch;color:#d8d2c0}
-.meta{font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.links a{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border:1px solid var(--bone);border-radius:999px;padding:9px 16px;transition:background .3s,color .3s}
+.hero .lede{font-family:var(--serif);font-size:clamp(1.1rem,2.2vw,1.45rem);max-width:52ch;line-height:1.45;color:#e6dfcc}
+.section{padding:80px 0;border-bottom:1px solid var(--line)}
+.section h2{font-size:clamp(2rem,5vw,3.4rem);font-weight:900;text-transform:uppercase;letter-spacing:-.03em;line-height:.95;margin:12px 0 30px}
+.release{display:grid;grid-template-columns:minmax(220px,300px) 1fr;gap:48px;padding:56px 0;border-bottom:1px solid var(--line);align-items:start}
+.release:last-child{border-bottom:none}
+.cover{position:relative;aspect-ratio:1/1;background:linear-gradient(160deg,#1c1915 0%,#0b0a09 70%);border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:18px;box-shadow:0 30px 60px -20px rgba(0,0,0,.8)}
+.cover::before{content:'';position:absolute;inset:0;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .5 0'/></filter><rect width='100%' height='100%' filter='url(%23g)'/></svg>");opacity:.12;mix-blend-mode:overlay;pointer-events:none}
+.cover .ring{position:absolute;right:-30%;top:-10%;width:90%;aspect-ratio:1;border-radius:50%;border:1px solid rgba(233,162,59,.35);box-shadow:inset 0 0 0 18px rgba(0,0,0,.6),inset 0 0 0 19px rgba(232,226,208,.08)}
+.cover .ring::after{content:'';position:absolute;inset:38%;border-radius:50%;background:var(--amber);opacity:.85}
+.cover .t{position:relative;font-weight:900;text-transform:uppercase;letter-spacing:-.03em;line-height:.9;font-size:clamp(1.5rem,3.2vw,2.3rem)}
+.cover .b{position:relative;font-family:var(--mono);font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);display:flex;justify-content:space-between}
+.cover.bone{background:linear-gradient(160deg,#ece5d2,#cfc6ad);color:var(--obs)}
+.cover.bone .b{color:#4a4438}
+.cover.bone .ring{border-color:rgba(11,10,9,.5)}
+.cover.bone .ring::after{background:var(--obs)}
+.cover.amber{background:linear-gradient(160deg,#e9a23b,#8a5a16);color:var(--obs)}
+.cover.amber .b{color:#2a1c06}
+.cover.amber .ring{border-color:rgba(11,10,9,.6)}
+.cover.amber .ring::after{background:var(--obs)}
+.cover.pastel{background:linear-gradient(160deg,#ffd6e7,#f5a6c9);color:#3b1a2a}
+.cover.pastel .b{color:#6b3350}
+.cover.pastel .ring{border-color:rgba(59,26,42,.4)}
+.cover.pastel .ring::after{background:#ff7fb0}
+.cover.plain{background:#0d0c0b}
+.release .kicker{font-family:var(--mono);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);margin-bottom:10px}
+.release h3{font-size:clamp(1.6rem,3.6vw,2.6rem);font-weight:900;text-transform:uppercase;letter-spacing:-.025em;line-height:1;margin-bottom:14px}
+.story{font-family:var(--serif);font-size:1.08rem;line-height:1.7;color:#ddd6c3;max-width:66ch}
+.story p{margin-bottom:16px}
+.story em{color:var(--amber);font-style:normal}
+.pull{border-left:3px solid var(--amber);padding:6px 0 6px 18px;margin:22px 0;font-family:var(--serif);font-style:italic;font-size:1.15rem;color:var(--bone);max-width:60ch}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border:1px solid var(--line);margin:22px 0;max-width:720px}
+.facts div{padding:12px 14px;border-right:1px solid var(--line);font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.facts div:last-child{border-right:none}
+.facts b{display:block;color:var(--bone);font-size:.85rem;letter-spacing:.06em;margin-top:4px;font-weight:400}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.links a{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border:1px solid var(--bone);border-radius:999px;padding:9px 16px;transition:background .3s,color .3s}
 .links a:hover{background:var(--bone);color:var(--obs)}
-.embed{margin-top:18px;border:1px solid var(--line);border-radius:6px;overflow:hidden;max-width:820px}
+.embed{margin-top:22px;border:1px solid var(--line);overflow:hidden;max-width:820px}
 .embed iframe{display:block;width:100%;border:0}
-.tags{margin-top:14px}
-.tag{display:inline-block;border:1px solid var(--line);padding:3px 8px;font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;margin:0 6px 6px 0}
-.note{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-top:10px}
-.manifesto{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
-.manifesto p{font-size:1.1rem;margin-bottom:18px}
+.tags{margin-top:16px}
+.tag{display:inline-block;border:1px solid var(--line);padding:3px 9px;font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;margin:0 6px 6px 0}
+.note{font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-top:12px}
+.manifesto{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:start}
+.manifesto p{font-family:var(--serif);font-size:1.12rem;line-height:1.7;margin-bottom:18px;color:#e2dbc8}
 .dock{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border:1px solid var(--line)}
-.dock a{display:flex;justify-content:space-between;align-items:center;padding:26px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;transition:background .35s,color .35s}
+.dock a{display:flex;justify-content:space-between;align-items:center;padding:26px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;font-family:var(--mono);font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;transition:background .35s,color .35s}
 .dock a:hover{background:var(--amber);color:var(--obs)}
-footer{padding:36px 0;font-family:var(--mono);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
-@media (max-width:760px){.manifesto{grid-template-columns:1fr}}
+.press{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.press div{border-top:1px solid var(--line);padding-top:16px;font-family:var(--serif);color:#cfc7b3}
+footer{padding:40px 0;font-family:var(--mono);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+@media (max-width:820px){.release{grid-template-columns:1fr;gap:28px}.cover{max-width:300px}.manifesto,.press{grid-template-columns:1fr}header.top nav{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -51,69 +80,130 @@ footer{padding:36px 0;font-family:var(--mono);font-size:.7rem;letter-spacing:.2e
 
 <div class="wrap">
 <header class="top">
-<div class="mono">DEXTERDAMAD // Jashan Joher</div>
-<nav><a href="#work">Work</a><a href="#listen">Listen</a><a href="#manifesto">Manifesto</a></nav>
+<div class="mono">DEXTERDAMAD // Press Kit</div>
+<nav><a href="#work">Releases</a><a href="#listen">Listen</a><a href="#manifesto">Manifesto</a><a href="#press">Press</a></nav>
 </header>
 
 <section class="hero">
-<div class="mono accent">Ritual Realism // Master Portfolio</div>
+<div class="mono accent">Ritual Realism // Master Portfolio // 2026</div>
 <h1><span>DEXTER</span><span class="outline">DAMAD</span></h1>
-<p class="sub">Five pillars of one practice: 22-shruti raga grammar set against unquantized nocturnal sound design, acid deconstruction at 130 BPM, modular ragas that generate their own logic, a pastel DSP alter-ego, and the analog stress tests underneath it all.</p>
+<p class="lede">A single practice split across five pillars. Twenty-two shruti grammar pressed against 180-plus BPM ritual realism, acid deconstructed at 130, drones that write their own raga, a pastel DSP alter-ego, and the analog stress tests that hold it all up.</p>
 </section>
 
 <section class="section" id="work">
 <div class="wrap">
-<div class="mono accent">01 / Five pillars</div>
-<h2>The stack</h2>
+<div class="mono accent">01 / Releases</div>
+<h2>The five pillars</h2>
 
-<article class="glass">
-<div class="meta">01 &middot; LP &middot; Ritual Realism &middot; DEXTERDAMAD</div>
+<article class="release">
+<div>
+<div class="cover"><div class="ring"></div><div class="b"><span>DEXTERDAMAD</span><span>LP</span></div><div class="t">Anything<br>and<br>Everything</div></div>
+</div>
+<div>
+<div class="kicker">Pillar 01 / LP / Ritual Realism</div>
 <h3>Anything and Everything</h3>
-<p>The friction of 22-shruti Indian classical raga modal grammar colliding with unquantized 180+ BPM nocturnal sound design. A refusal of commercial psy-slop and neon tropes: the ritual is kept, the gloss is not.</p>
+<div class="story">
+<p>The record starts where two clocks disagree. On one side sits the 22-shruti system, a microtonal grid where a single note can carry the weight of an entire lineage. On the other sits the 180-plus BPM psycore pulse, a machine that refuses to rest and asks the listener to keep up or get out of the way.</p>
+<p>Joher does not treat the collision as a gimmick. The raga is kept whole. The grammar of the komal and the shuddha is left intact, and the tempo is pushed until the ritual becomes something physical rather than decorative.</p>
+<p>Underneath the surface is a question borrowed from Advaita Vedanta: if the self and the whole are not two, what is the sound of a single thing hitting the wall of its own limit? The answer, here, arrives in Mahakali's register: destructive, clarifying, and unsentimental. The record is not asking for belief. It is documenting what happens when the mind is pushed past the point of comfort and keeps going.</p>
+</div>
+<div class="pull">Ritual is kept. The gloss is not.</div>
+<div class="facts"><div>Format<b>LP</b></div><div>Tempo<b>180+ BPM</b></div><div>Tuning<b>22 shruti</b></div><div>Tradition<b>Raga grammar</b></div></div>
 <div class="embed"><iframe width="100%" height="352" src="https://www.youtube.com/embed/videoseries?list=OLAK5uy_lFvO-2eMTKfF0BtHvG6whBbTNFiIusyag" title="ANYTHING AND EVERYTHING on YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 <div class="links">
 <a href="https://youtube.com/playlist?list=OLAK5uy_lFvO-2eMTKfF0BtHvG6whBbTNFiIusyag&si=CcSbV6mEoNa4VJeS" target="_blank" rel="noopener">Open playlist on YouTube</a>
 <a href="https://music.apple.com/in/artist/dexterdamad/1883505353" target="_blank" rel="noopener">Apple Music</a>
 <a href="https://dexterdamad.bandcamp.com" target="_blank" rel="noopener">Bandcamp</a>
 </div>
+</div>
 </article>
 
-<article class="glass">
-<div class="meta">02 &middot; Single &middot; 130 BPM &middot; Acid deconstruction</div>
+<article class="release">
+<div>
+<div class="cover amber"><div class="ring"></div><div class="b"><span>DEXTERDAMAD</span><span>Single</span></div><div class="t">GWAAR</div></div>
+</div>
+<div>
+<div class="kicker">Pillar 02 / Single / 130 BPM</div>
 <h3>GWAAR</h3>
-<p>Born out of sheer alienation and creative rivalry. A raw 130 BPM acid workout: a Roland 303 squelch pushed through non-linear diode clipping, zero quantization, pure human pulse.</p>
+<div class="story">
+<p>GWAAR was made out of alienation and a little creative rivalry. It is a 130 BPM acid workout built on a Roland 303 line that has been pulled apart and pushed through non-linear diode clipping until the squelch turns to grit.</p>
+<p>There is no quantization to hide behind. The timing leans and recovers the way a human hand does on a live machine, and the groove never fully settles. It is street-level and hypnotic, the kind of loop that works on a floor at 3 AM and on a headphone in a stairwell.</p>
+</div>
+<div class="pull">Raw 303, bent by diode clipping, with the human pulse left in.</div>
+<div class="facts"><div>Format<b>Single</b></div><div>Tempo<b>130 BPM</b></div><div>Engine<b>303 acid</b></div><div>Process<b>Diode clipping</b></div></div>
 <div class="embed"><iframe width="100%" height="166" scrolling="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/jashan-joher/gwaar&color=%23e9a23b&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false" title="GWAAR on SoundCloud" loading="lazy"></iframe></div>
 <div class="links"><a href="https://soundcloud.com/jashan-joher/gwaar" target="_blank" rel="noopener">Open on SoundCloud</a></div>
+</div>
 </article>
 
-<article class="glass">
-<div class="meta">03 &middot; EP &middot; Modular &middot; VCV Rack &middot; 22-shruti microtonal soul</div>
-<h3>Generative Modular Raga &amp; Tabla Drone (Ambient EP)</h3>
-<p>CV modulation shifting between Raag Bhairavi (Komal Re, Ga, Dha, Ni) and Ahir Bhairav (Shuddha Ga, Komal Ni), driven by Sea World CV sequencers. A Mutable Instruments Rings physical-modeling sitar sits in the chain, and clock dividers calculate asymmetrical taal and laya that echo the breathing of Bayan and Dayan percussion.</p>
+<article class="release">
+<div>
+<div class="cover bone"><div class="ring"></div><div class="b"><span>DEXTERDAMAD</span><span>EP</span></div><div class="t">Ambient<br>EP</div></div>
+</div>
+<div>
+<div class="kicker">Pillar 03 / EP / Generative Modular Raga and Tabla Drone</div>
+<h3>Ambient EP</h3>
+<div class="story">
+<p>This EP is built as architecture rather than song. Sea World CV sequencers step through the patterns while Mutable Instruments Rings supplies the physical-modelled sitar body. The raga does not get played; it gets generated.</p>
+<p>The modulation moves between Raag Bhairavi, with its komal re, ga, dha and ni, and Ahir Bhairav, with its shuddha ga and komal ni. Clock dividers set asymmetric taal and laya that breathe in the way bayan and dayan percussion do when they are not trying to impress anyone.</p>
+<p>The result is a meditative microtonal drone that never fully resolves. You are not guided through it. You are placed inside it and left to notice what changes.</p>
+</div>
+<div class="pull">A drone that never resolves, shaped by raga grammar and left to evolve.</div>
+<div class="facts"><div>Format<b>EP</b></div><div>Modules<b>Sea World CV</b></div><div>Voice<b>Mutable Rings</b></div><div>Rack<b>VCV Rack</b></div></div>
 <div class="embed"><iframe width="100%" height="352" src="https://www.youtube.com/embed/videoseries?list=OLAK5uy_lteJNHTwrqhsjiWy_R9YCaBjr9Gf169nk" title="Ambient EP on YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 <div class="links"><a href="https://youtube.com/playlist?list=OLAK5uy_lteJNHTwrqhsjiWy_R9YCaBjr9Gf169nk&si=-XcrftqMVLfhIre7" target="_blank" rel="noopener">Open Ambient EP on YouTube</a></div>
 <div class="tags"><span class="tag">Sea World CV</span><span class="tag">Mutable Rings</span><span class="tag">VCV Rack</span><span class="tag">Bhairavi / Ahir Bhairav</span></div>
+</div>
 </article>
 
-<article class="glass">
-<div class="meta">03b &middot; Single</div>
+<article class="release">
+<div>
+<div class="cover plain"><div class="ring"></div><div class="b"><span>DEXTERDAMAD</span><span>Single</span></div><div class="t">Single<br>Ambient</div></div>
+</div>
+<div>
+<div class="kicker">Pillar 03b / Single</div>
 <h3>Single Ambient</h3>
+<div class="story">
+<p>A study in stillness. Single Ambient strips the EP down to a texture and asks how long a sound can be held before it stops being a sound and becomes a room.</p>
+<p>Nothing here is trying to resolve. The piece is closer to a surface you can stand on than a track you can follow.</p>
+</div>
+<div class="pull">Held still, and listened to in full.</div>
 <div class="embed"><iframe width="100%" height="352" src="https://www.youtube.com/embed/videoseries?list=OLAK5uy_mBnHTBlm8v9IQRVQfKFuDRARzAKGjnDWo" title="Single Ambient on YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 <div class="links"><a href="https://youtube.com/playlist?list=OLAK5uy_mBnHTBlm8v9IQRVQfKFuDRARzAKGjnDWo&si=iYCmumtI8Do7Vc0t" target="_blank" rel="noopener">Open Single Ambient on YouTube</a></div>
+</div>
 </article>
 
-<article class="glass">
-<div class="meta">04 &middot; Pastel alter-ego &middot; C++ / JUCE &middot; ESP32 Eurorack</div>
+<article class="release">
+<div>
+<div class="cover pastel"><div class="ring"></div><div class="b"><span>MAYA</span><span>DSP</span></div><div class="t">Maya<br>DSP</div></div>
+</div>
+<div>
+<div class="kicker">Pillar 04 / Software and Hardware</div>
 <h3>MAYA DSP</h3>
-<p>Bubblegum pink, soft-touch interface wrapping C++ and JUCE DSP and custom ESP32 Eurorack modules. The stark, gentle counterpart to the obsidian practice: same engineering, opposite temperature.</p>
+<div class="story">
+<p>MAYA is the alter-ego, and it is deliberately the opposite of DEXTERDAMAD. Where the practice is obsidian and ritual, MAYA is bubblegum pink, soft-touch and cute on the surface.</p>
+<p>Underneath is serious engineering: a C++ DSP suite built on JUCE 8.0.4, and custom ESP32-S3 Eurorack hardware. The same discipline runs through both sides. The temperature changes, and the rigor does not.</p>
+</div>
+<div class="pull">Same engineering. Opposite temperature.</div>
+<div class="facts"><div>Software<b>C++ / JUCE 8.0.4</b></div><div>Hardware<b>ESP32-S3</b></div><div>Format<b>Eurorack</b></div></div>
 <div class="links"><a href="https://github.com/jashanjoher/maya-dsp" target="_blank" rel="noopener">View on GitHub</a></div>
+</div>
 </article>
 
-<article class="glass">
-<div class="meta">05 &middot; Analog hardware</div>
+<article class="release">
+<div>
+<div class="cover plain"><div class="ring"></div><div class="b"><span>DEXTERDAMAD</span><span>Archive</span></div><div class="t">Transistors</div></div>
+</div>
+<div>
+<div class="kicker">Pillar 05 / Analog Hardware</div>
 <h3>Transistors</h3>
-<p>The sonic foundation of the obsidian noise aesthetic: hardware stress tests recorded live, direct to tape. Raw signal, no safety net.</p>
+<div class="story">
+<p>Transistors is the bedrock under everything else. It is a body of analog hardware stress tests: circuits pushed past their comfortable range to see where they bend, distort and hold.</p>
+<p>Nothing is polished for the listener. The signal is kept raw, because the stress is the subject.</p>
+</div>
+<div class="pull">Raw signal. No safety net.</div>
 <p class="note">No confirmed listening link yet.</p>
+</div>
 </article>
 </div>
 </section>
@@ -142,6 +232,17 @@ footer{padding:36px 0;font-family:var(--mono);font-size:.7rem;letter-spacing:.2e
 <p>Music is not a feed. It is a room you enter and cannot leave on your own terms.</p>
 <p>Machines generate, hands decide, and the record keeps both the error and the intent. Ritual realism means the process is the proof.</p>
 <p>Listen in the dark, at volume, all the way through.</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="press">
+<div class="wrap">
+<div class="mono accent">04 / Press</div>
+<h2>Press and booking</h2>
+<div class="press">
+<div>Press quotes will be added once they are confirmed with their sources.</div>
+<div>Booking and press contact: to be added.</div>
 </div>
 </div>
 </section>
